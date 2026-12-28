@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfaf3"/><stop offset="1" stop-color="#eee6d4"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1b1b1b"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0262d"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1b1b1b"/></marker>
+<marker id="a3r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0262d"/></marker>
+<marker id="i3" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M5 0 V10" stroke="#1b1b1b" stroke-width="3"/></marker>
+<marker id="i3r" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M5 0 V10" stroke="#c0262d" stroke-width="3"/></marker>
+<marker id="inh" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M4 -1 V11" stroke="#1b1b1b" stroke-width="3.4"/></marker>
+<marker id="inhr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M4 -1 V11" stroke="#c0262d" stroke-width="3.4"/></marker></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<path d="M300.0 260.0 L300.0 330.0 L380.0 330.0 L380.0 420.0 L470.0 420.0 L470.0 500.0 L580.0 500.0 L580.0 570.0 L700.0 570.0 L700.0 620.0 L774.0 620.0 L774.0 774.0 L300.0 774.0 Z" fill="#d9d0bd"/><path d="M300.0 260.0 L300.0 330.0 L380.0 330.0 L380.0 420.0 L470.0 420.0 L470.0 500.0 L580.0 500.0 L580.0 570.0 L700.0 570.0 L700.0 620.0 L774.0 620.0" fill="none" stroke="#1b1b1b" stroke-width="14" stroke-linejoin="round"/><path d="M260 230 V 794 H 820" fill="none" stroke="#1b1b1b" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><circle cx="300" cy="330" r="26" fill="#1b1b1b"/><circle cx="380" cy="420" r="26" fill="#1b1b1b"/><circle cx="470" cy="500" r="34" fill="#c0262d"/><circle cx="580" cy="570" r="26" fill="#1b1b1b"/><circle cx="700" cy="620" r="26" fill="#1b1b1b"/>
+</svg>

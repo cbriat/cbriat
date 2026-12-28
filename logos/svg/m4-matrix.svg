@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfaf3"/><stop offset="1" stop-color="#eee6d4"/></linearGradient>
+<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1b1b1b"/></marker>
+<marker id="ahr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#c0262d"/></marker>
+<marker id="a3" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1b1b1b"/></marker>
+<marker id="a3r" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#c0262d"/></marker>
+<marker id="i3" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M5 0 V10" stroke="#1b1b1b" stroke-width="3"/></marker>
+<marker id="i3r" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M5 0 V10" stroke="#c0262d" stroke-width="3"/></marker>
+<marker id="inh" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M4 -1 V11" stroke="#1b1b1b" stroke-width="3.4"/></marker>
+<marker id="inhr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M4 -1 V11" stroke="#c0262d" stroke-width="3.4"/></marker></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<path d="M330 250 H 260 V 774 H 330" fill="none" stroke="#1b1b1b" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/><path d="M694 250 H 764 V 774 H 694" fill="none" stroke="#1b1b1b" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/><circle cx="382" cy="382" r="42" fill="#1b1b1b"/><circle cx="512" cy="382" r="30" fill="none" stroke="#8a8a8a" stroke-width="12"/><circle cx="642" cy="382" r="30" fill="none" stroke="#8a8a8a" stroke-width="12"/><circle cx="382" cy="512" r="30" fill="none" stroke="#8a8a8a" stroke-width="12"/><circle cx="512" cy="512" r="42" fill="#c0262d"/><circle cx="642" cy="512" r="30" fill="none" stroke="#8a8a8a" stroke-width="12"/><circle cx="382" cy="642" r="30" fill="none" stroke="#8a8a8a" stroke-width="12"/><circle cx="512" cy="642" r="30" fill="none" stroke="#8a8a8a" stroke-width="12"/><circle cx="642" cy="642" r="42" fill="#1b1b1b"/>
+</svg>
