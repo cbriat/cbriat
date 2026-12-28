@@ -22,7 +22,7 @@
 
 ## Dynamical systems and control
 
-- <img src="logos/svg/m7-matrix-curve.svg" width="28" height="28" align="top" alt="matrices along a trajectory"> **[MVST-Matlab](https://github.com/cbriat/MVST-Matlab)**: analysis and synthesis of linear matrix-valued dynamical systems: stochastic, impulsive, switched and positive systems.
+- <img src="logos/svg/m7-matrix-curve.svg" width="28" height="28" align="top" alt="matrices along a trajectory"> **[MVST-Matlab](https://github.com/cbriat/MVST-Matlab)**: analysis and synthesis of linear matrix-valued dynamical systems
 - <img src="logos/svg/c5-hybrid.svg" width="28" height="28" align="top" alt="bouncing ball"> **[HybridSystemsToolbox](https://github.com/cbriat/HybridSystemsToolbox)**: MATLAB functions for the analysis and control of hybrid systems.
 
 ## Design and optimization
